@@ -1,0 +1,41 @@
+{
+ "cartella": "home-studio-cosa-comprare",
+ "pref": "home-studio-acquisti",
+ "nomecover": "Dritta_HomeStudioAcquisti",
+ "foto": "home-studio-cosa-comprare-hero-2.jpg",
+ "titolo": "Home studio: cosa serve comprare veramente",
+ "titolo_cta": "La classifica completa degli acquisti",
+ "url": "offlmts.com/home-studio-acquisti",
+ "slide": [
+  {
+   "titolo": "Cavi, scheda audio, plugin",
+   "testo": "Cavi di lusso, una scheda più cara e plugin nuovi cambiano <strong>molto poco</strong> il tuo pezzo.",
+   "muto": "Una Scarlett Solo basta per una sola sorgente."
+  },
+  {
+   "titolo": "Il microfono",
+   "testo": "In una stanza non trattata meglio un <strong>dinamico</strong>: prende meno ambiente.",
+   "muto": "Il condensatore cattura ogni riflessione delle pareti."
+  },
+  {
+   "titolo": "Monitor via dalla scrivania",
+   "testo": "Il tweeter va <strong>all'altezza delle orecchie</strong>, su uno stand.",
+   "muto": "Sulla scrivania il suono rimbalza e sporca i medio-bassi."
+  },
+  {
+   "titolo": "Conosci le tue casse",
+   "testo": "Pochi brani di riferimento, ascoltati <strong>a volume pareggiato</strong>, valgono più di un acquisto.",
+   "muto": "Spostare le casse a triangolo è gratis."
+  },
+  {
+   "titolo": "Il trattamento acustico",
+   "testo": "<strong>Pannelli spessi</strong> sulle prime riflessioni e bass trap negli angoli.",
+   "muto": "Niente pannelli piramidali di spugna: assorbono solo gli acuti."
+  },
+  {
+   "titolo": "Prima dove ascolti",
+   "testo": "Prima si sistema <strong>dove e come ascolti</strong>, poi si compra.",
+   "muto": "È l'acquisto meno eccitante e fa funzionare tutti gli altri."
+  }
+ ]
+}
