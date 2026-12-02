@@ -6,10 +6,11 @@
  "titolo": "Home studio: cosa serve comprare veramente",
  "titolo_cta": "La classifica completa degli acquisti",
  "url": "offlmts.com/home-studio-acquisti",
+ "css_extra": ".cta .url{font-size:38px;white-space:nowrap}",
  "slide": [
   {
-   "titolo": "Cavi, scheda audio, plugin",
-   "testo": "Cavi di lusso, una scheda più cara e plugin nuovi cambiano <strong>molto poco</strong> il tuo pezzo.",
+   "titolo": "Scheda audio, cavi, plugin",
+   "testo": "Una scheda più cara, cavi di lusso e plugin nuovi cambiano <strong>molto poco</strong> il tuo pezzo.",
    "muto": "Una Scarlett Solo basta per una sola sorgente."
   },
   {
@@ -24,7 +25,7 @@
   },
   {
    "titolo": "Conosci le tue casse",
-   "testo": "Pochi brani di riferimento, ascoltati <strong>a volume pareggiato</strong>, valgono più di un acquisto.",
+   "testo": "Pochi brani di riferimento, ascoltati <strong>a volume pareggiato</strong>, valgono più di un paio di speaker nuovi costosi.",
    "muto": "Spostare le casse a triangolo è gratis."
   },
   {
@@ -33,9 +34,9 @@
    "muto": "Niente pannelli piramidali di spugna: assorbono solo gli acuti."
   },
   {
-   "titolo": "Prima dove ascolti",
-   "testo": "Prima si sistema <strong>dove e come ascolti</strong>, poi si compra.",
-   "muto": "È l'acquisto meno eccitante e fa funzionare tutti gli altri."
+   "titolo": "L'ordine giusto",
+   "testo": "Prima <strong>stanza e casse</strong>, poi monitor, cuffie e microfono.",
+   "muto": "Da niente a qualcosa è un salto enorme, da buono a un po’ meglio quasi mai."
   }
  ]
 }
