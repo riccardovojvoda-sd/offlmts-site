@@ -1,14 +1,14 @@
 name: Build e deploy offlmts.com
 
 # Costruisce il sito con Eleventy e lo pubblica su GitHub Pages.
-# Parte a ogni push su main, a mano, e due volte al giorno (07:00 e 17:00 UTC): la build programmata fa comparire
+# Parte a ogni push su main, a mano, e alle 06, 07, 17 e 18 UTC (ora di uscita italiana con ora solare e legale): la build programmata fa comparire
 # da sole le Dritte con data raggiunta (vedi lib/articoli.js). Il dominio custom viene dal file CNAME in _site.
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 7,17 * * *"
+    - cron: "0 6,7,17,18 * * *"
   workflow_dispatch:
 
 permissions:
