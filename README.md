@@ -46,4 +46,6 @@ Il player Spotify si carica solo al clic (niente cookie di terze parti prima).
 
 ## Movimento (dal 14/11/2026)
 
+Clic sui contatti (24/12/2026): `src/assets/js/clic-contatti.js` manda l'evento `contatto` ad Analytics (metodo e pagina) quando si preme mail, WhatsApp, Telegram o telefono, solo con i cookie accettati. I messaggi non cambiano: Riccardo non vuole frasi preimpostate. Da dove arrivava la visita lo dà Analytics; i totali per settimana vanno nella colonna "Clic su WhatsApp e mail (da dove)" della pagina 📈 Traffico (`tool-personali/articoli-settimanali/traffico.py`).
+
 Entrata dei blocchi allo scorrimento (`src/assets/js/movimento.js`, classe `js-movimento` messa da uno script in testa a `base.njk`) e reazioni al passaggio del mouse: regole nel blocco "Movimento" in fondo a `src/_includes/css/sito.css`. Solo spostamento e trasparenza, niente sfumature; chi chiede meno animazioni al sistema vede la pagina ferma. Soglia di entrata 0: un elenco più alto di molti schermi (le Dritte sul telefono) non arriverebbe mai a una quota visibile. Blocchi nuovi da far entrare: aggiungerli a `blocchi` in movimento.js e allo stesso elenco nel CSS.
