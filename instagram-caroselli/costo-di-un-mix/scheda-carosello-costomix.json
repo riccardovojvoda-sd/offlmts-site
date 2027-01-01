@@ -1,0 +1,40 @@
+{
+ "cartella": "costo-di-un-mix",
+ "pref": "costomix",
+ "nomecover": "Dritta_Costo_Mix",
+ "foto": "cosa-fa-alzare-il-costo-di-un-mix.jpg",
+ "titolo": "Cosa fa salire il costo di un mix",
+ "titolo_cta": "Come preparare i file prima di mandarli",
+ "url": "offlmts.com/costo-mix",
+ "slide": [
+  {
+   "titolo": "Quante tracce, quante voci",
+   "testo": "Principale, doppie, sporche, cori, featuring: <strong>ogni voce</strong> va pulita e messa al suo posto."
+  },
+  {
+   "titolo": "Come arriva il beat",
+   "testo": "Con le <strong>tracce separate</strong> posso lavorare su ogni suono. Con un <strong>file stereo</strong> il lavoro si concentra sulla voce."
+  },
+  {
+   "titolo": "Cosa lo fa salire",
+   "testo": "Il <strong>riordino della sessione</strong>: file da riconoscere, voci diverse sulla stessa traccia, tracce da rimettere a tempo.",
+   "muto": "Tutto quello che va fatto prima di toccare il suono."
+  },
+  {
+   "titolo": "Cosa lo fa scendere",
+   "testo": "<strong>Nomi chiari</strong>, un solo suono per traccia, tutte le tracce dallo <strong>stesso punto di partenza</strong>, take già scelte.",
+   "muto": "\"Voce_Strofa1\" al posto di \"Audio_01\"."
+  },
+  {
+   "titolo": "Una nota di testo",
+   "testo": "<strong>BPM</strong>, <strong>tonalità</strong> e due o tre <strong>reference</strong>, insieme al provino.",
+   "muto": "Più cose sento prima, più il preventivo è preciso."
+  },
+  {
+   "titolo": "EP e album",
+   "testo": "Il prezzo è <strong>a forfait per brano</strong>. Può scendere se ogni pezzo è organizzato in maniera simile.",
+   "muto": "Mix e master li faccio sempre insieme."
+  }
+ ],
+ "css_extra": ".cA .sfondo{background-size:auto 900px;background-position:35% 0;-webkit-mask-image:none;mask-image:none}.cA .velo{background:linear-gradient(180deg,rgba(11,10,9,0) 0%,rgba(11,10,9,0) 30%,rgba(11,10,9,.25) 40%,rgba(11,10,9,.6) 50%,rgba(11,10,9,.88) 58%,#0b0a09 66%,#0b0a09 100%) !important}"
+}

@@ -1,0 +1,32 @@
+{
+ "cartella": "rifare-mix-altrove",
+ "pref": "rifaremix",
+ "nomecover": "Dritta_Rifare_Mix",
+ "foto": "rifare-il-mix-altrove-cartella-file-regia.jpg",
+ "titolo": "Il mix non ti convince? Fatti dare questi file",
+ "titolo_cta": "I file da farti dare, uno per uno",
+ "url": "offlmts.com/rifare-mix",
+ "slide": [
+  {
+   "titolo": "Le voci dry",
+   "testo": "Ogni voce sulla <strong>sua traccia</strong>, <strong>senza autotune, riverbero e compressore</strong>.",
+   "muto": "Principale, doppie, sporche e cori, con le take già scelte."
+  },
+  {
+   "titolo": "Gli effetti che ti piacciono",
+   "testo": "Un delay su una parola o una voce filtrata fanno parte del pezzo: chiedili <strong>su una traccia in più</strong>.",
+   "muto": "La versione dry ti serve lo stesso."
+  },
+  {
+   "titolo": "Il beat in tracce",
+   "testo": "Cassa, basso, batteria e melodie <strong>separate</strong>. Chiedile a <strong>chi ha fatto il beat</strong>.",
+   "muto": "Comprato online? Guarda cosa comprende la licenza."
+  },
+  {
+   "titolo": "Il formato",
+   "testo": "Chiedi file <strong>WAV</strong>, con tutte le tracce che partono <strong>dall'inizio del pezzo</strong>.",
+   "muto": "Un MP3 convertito in WAV resta un MP3."
+  }
+ ],
+ "css_extra": ".cA .sfondo{background-size:auto 900px;background-position:50% 0;-webkit-mask-image:none;mask-image:none}.cA .velo{background:linear-gradient(180deg,rgba(11,10,9,0) 0%,rgba(11,10,9,0) 405px,rgba(11,10,9,.25) 540px,rgba(11,10,9,.6) 675px,rgba(11,10,9,.88) 783px,#0b0a09 891px,#0b0a09 100%) !important}"
+}
