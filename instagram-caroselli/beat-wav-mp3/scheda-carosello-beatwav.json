@@ -1,0 +1,37 @@
+{
+ "cartella": "beat-wav-mp3",
+ "pref": "beatwav",
+ "nomecover": "Dritta_Beat_Wav",
+ "foto": "beat-wav-o-mp3-cosa-chiedere-al-producer.jpg",
+ "titolo": "Beat in WAV o MP3? Cosa chiedere al producer",
+ "titolo_cta": "Il beat giusto, prima di registrare",
+ "url": "offlmts.com/beat-wav",
+ "slide": [
+  {
+   "titolo": "Cosa si perde in un MP3",
+   "testo": "Per occupare meno spazio, l'MP3 <strong>butta via parti del suono</strong>: acuti, attacchi dei colpi, stereo.",
+   "muto": "In cuffia suona bene. In mix e in master i difetti vengono fuori."
+  },
+  {
+   "titolo": "Chiedi il beat in WAV",
+   "testo": "A <strong>24 bit</strong> e <strong>44,1 kHz</strong>, meglio senza il gain del limiter sul master.",
+   "muto": "Un MP3 convertito in WAV resta un MP3."
+  },
+  {
+   "titolo": "Le tracce separate",
+   "testo": "Con cassa, basso, batteria e melodie <strong>separate</strong> faccio spazio alla voce senza toccare tutto il beat.",
+   "muto": "Conviene averle. Se servono davvero dipende dal pezzo."
+  },
+  {
+   "titolo": "BPM, tonalità e tag",
+   "testo": "Fatti dare <strong>BPM</strong>, <strong>tonalità</strong> e la versione <strong>senza il tag vocale</strong>.",
+   "muto": "Guarda anche la licenza: quella base spesso dà solo l'MP3."
+  },
+  {
+   "titolo": "Hai solo l'MP3?",
+   "testo": "Si registra lo stesso: chiedi almeno il <strong>320 kbps</strong>.",
+   "muto": "Con il WAV, a parità di tutto il resto, il risultato è migliore."
+  }
+ ],
+ "css_extra": ".cA .sfondo{background-size:1080px auto;background-position:50% 60px;background-repeat:no-repeat;-webkit-mask-image:none;mask-image:none}.cA .velo{background:none !important}"
+}
